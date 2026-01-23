@@ -1,6 +1,8 @@
 # Task Tracker App
 A simple and intuitive Flutter application to manage your daily tasks. Easily add, view, and track your to-do items.
 <br/>
+## Video Demo
+<br/>
 https://github.com/user-attachments/assets/f8eb0b53-4d9f-43e8-b416-695e431cdbcb
 
 
