@@ -1,16 +1,18 @@
-# task_one
+# Task Tracker App
+A simple and intuitive Flutter application to manage your daily tasks. Easily add, view, and track your to-do items.
+<br/>
+https://github.com/user-attachments/assets/f8eb0b53-4d9f-43e8-b416-695e431cdbcb
 
-A new Flutter project.
 
-## Getting Started
+# 📱 Features
+Add New Tasks quickly and easily
 
-This project is a starting point for a Flutter application.
+View Tasks in a clean list interface
 
-A few resources to get you started if this is your first Flutter project:
+Track Completion of your tasks
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Cross-Platform - runs on iOS, Android, web, and desktop
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# 📸 Screenshots
+<p align="center"> <img width="344" height="799" alt="image" src="https://github.com/user-attachments/assets/52bf23e1-9188-4c65-a57e-826ea4af44d2" />
+</p>
